@@ -1,6 +1,4 @@
-# 📘 Blog API
-
-API para gerenciamento de posts de blog com autenticação JWT, SignalR para notificações em tempo real via WebSocket e Swagger para documentação.
+# 📘 Estapar.Contratante API
 
 ---
 
@@ -10,8 +8,6 @@ API para gerenciamento de posts de blog com autenticação JWT, SignalR para not
 - **ASP.NET Core Web API**
 - **Entity Framework Core**
 - **MySQL**
-- **SignalR**
-- **JWT (Json Web Token)**
 - **Swagger**
 - **Docker & Docker Compose**
 
@@ -19,12 +15,7 @@ API para gerenciamento de posts de blog com autenticação JWT, SignalR para not
 
 ## 🧩 Funcionalidades
 
-- CRUD de Posts
-- Autenticação via JWT
-- Notificações em tempo real com SignalR
-- Swagger UI para teste das rotas
-
----
+- ***
 
 ## ⚙️ Como executar o projeto
 
@@ -40,8 +31,8 @@ API para gerenciamento de posts de blog com autenticação JWT, SignalR para not
 1. Clone este repositório:
 
    ```bash
-   git clone https://github.com/zWalterli/Blog.API
-   cd Blog.API
+   git clone https://github.com/zWalterli/Estapar.Contratante.API
+   cd Estapar.Contratante.API
    ```
 
 2. Suba a aplicação com Docker:
@@ -60,18 +51,6 @@ API para gerenciamento de posts de blog com autenticação JWT, SignalR para not
 ## 🔐 Endpoints protegidos
 
 A autenticação é feita via **JWT Bearer Token**. Após o login, inclua o token no Swagger clicando em **Authorize**.
-
----
-
-## 📡 WebSocket com SignalR
-
-Hub disponível na rota:
-
-```
-http://localhost:9000/hub/PostNotification
-```
-
-O cliente pode se conectar e ouvir o evento `"NewPost"` para receber notificações quando um novo post for criado.
 
 ---
 

@@ -1,15 +1,15 @@
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
 WORKDIR /src
 
-COPY Blog.sln ./
-COPY Blog.API/ ./Blog.API/
-COPY Blog.Application/ ./Blog.Application/
-COPY Blog.Data/ ./Blog.Data/
-COPY Blog.Domain/ ./Blog.Domain/
-COPY Blog.Test/ ./Blog.Test/
+COPY Estapar.Contratante.sln ./
+COPY Estapar.Contratante.API/ ./Estapar.Contratante.API/
+COPY Estapar.Contratante.Application/ ./Estapar.Contratante.Application/
+COPY Estapar.Contratante.Data/ ./Estapar.Contratante.Data/
+COPY Estapar.Contratante.Domain/ ./Estapar.Contratante.Domain/
+COPY Estapar.Contratante.Test/ ./Estapar.Contratante.Test/
 RUN dotnet restore
 
-WORKDIR /src/Blog.API
+WORKDIR /src/Estapar.Contratante.API
 RUN dotnet publish -c Release -o /app/publish
 
 FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
@@ -18,4 +18,4 @@ COPY --from=build /app/publish .
 
 EXPOSE 80
 
-ENTRYPOINT ["dotnet", "Blog.API.dll"]
+ENTRYPOINT ["dotnet", "Estapar.Contratante.API.dll"]

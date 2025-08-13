@@ -7,7 +7,7 @@
       "type": "process",
       "args": [
         "build",
-        "${workspaceFolder}/Blog.sln",
+        "${workspaceFolder}/Estapar.Contratante.sln",
         "/property:GenerateFullPaths=true",
         "/consoleloggerparameters:NoSummary;ForceNoAlign"
       ],
@@ -19,7 +19,7 @@
       "type": "process",
       "args": [
         "publish",
-        "${workspaceFolder}/Blog.sln",
+        "${workspaceFolder}/Estapar.Contratante.sln",
         "/property:GenerateFullPaths=true",
         "/consoleloggerparameters:NoSummary;ForceNoAlign"
       ],
@@ -29,7 +29,12 @@
       "label": "watch",
       "command": "dotnet",
       "type": "process",
-      "args": ["watch", "run", "--project", "${workspaceFolder}/Blog.sln"],
+      "args": [
+        "watch",
+        "run",
+        "--project",
+        "${workspaceFolder}/Estapar.Contratante.sln"
+      ],
       "problemMatcher": "$msCompile"
     }
   ]

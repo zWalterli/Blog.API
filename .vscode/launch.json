@@ -6,14 +6,10 @@
       "type": "coreclr",
       "request": "launch",
       "preLaunchTask": "build",
-      "program": "${workspaceFolder}/Blog.API/bin/Debug/net8.0/Blog.API.dll",
+      "program": "${workspaceFolder}/Estapar.Contratante.API/bin/Debug/net8.0/Estapar.Contratante.API.dll",
       "args": [],
-      "cwd": "${workspaceFolder}/Blog.API",
+      "cwd": "${workspaceFolder}/Estapar.Contratante.API",
       "stopAtEntry": false,
-      // "serverReadyAction": {
-      //   "action": "openExternally",
-      //   "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
-      // },
       "env": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       },
